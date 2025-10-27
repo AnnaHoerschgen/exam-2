@@ -1,0 +1,17 @@
+body {
+    margin: 0;
+    /* The body should have a minimum height to enable the flex container */
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.content {
+    /* Pushes the content area to take up all available space */
+    flex-grow: 1;
+}
+
+footer {
+    /* Footer will naturally sit at the bottom */
+    flex-shrink: 0;
+}
